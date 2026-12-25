@@ -6,7 +6,7 @@
 케이크 모양과 맛을 고르고, 몽오×또잉 스티커와 달콤한 토핑·숫자 초를 올린 뒤,
 레터링과 배경 테마를 골라 나만의 연말 인사 카드(1080×1080 PNG)로 저장할 수 있어요.
 
-- **온라인에서 바로 열기** · <https://nz68z7p8pm-droid.github.io/mongo-year-end-cake/>
+- **온라인에서 바로 열기** · <https://nz68z7p8pm-droid.github.io/mong-O-years-end_cake/>
 - **피클(Pickle) 미니앱** 탭에서도 같은 화면으로 열려요.
 
 ## 주요 기능
